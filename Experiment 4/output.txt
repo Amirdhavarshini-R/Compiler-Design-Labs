@@ -1,0 +1,11 @@
+Enter the variable:
+a
+Valid variable
+
+Enter the variable:
+6
+Invalid variable
+
+Enter the variable:
+a + b
+Invalid variable

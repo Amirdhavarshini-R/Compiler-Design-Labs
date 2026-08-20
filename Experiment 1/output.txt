@@ -1,0 +1,46 @@
+1.Create  2.Insert  3.Modify  4.Search  5.Display  6.Exit
+Enter your choice: 1
+Enter the number of entries: 2
+Enter variable name and value:
+BOB 30
+CHARLIE 45
+Table after creation:
+VARIABLE         VALUE
+BOB              30
+CHARLIE          45
+
+1.Create  2.Insert  3.Modify  4.Search  5.Display  6.Exit
+Enter your choice: 2
+Enter variable name and value:
+AMIR 50
+Table after insertion:
+VARIABLE         VALUE
+BOB              30
+CHARLIE          45
+AMIR             50
+
+1.Create  2.Insert  3.Modify  4.Search  5.Display  6.Exit
+Enter your choice: 3
+Enter variable to modify: BOB
+Current value of BOB is 30
+Enter new value: 60
+Table after modification:
+VARIABLE         VALUE
+BOB              60
+CHARLIE          45
+AMIR             50
+
+1.Create  2.Insert  3.Modify  4.Search  5.Display  6.Exit
+Enter your choice: 4
+Enter variable to search: CHARLIE
+Location: 2   Value: 45
+
+1.Create  2.Insert  3.Modify  4.Search  5.Display  6.Exit
+Enter your choice: 5
+VARIABLE         VALUE
+BOB              60
+CHARLIE          45
+AMIR             50
+
+1.Create  2.Insert  3.Modify  4.Search  5.Display  6.Exit
+Enter your choice: 6

@@ -1,0 +1,6 @@
+Enter declarations and expressions:
+int a;
+float b;
+int c;
+a = b + c;
+Type mismatch in assignment to a

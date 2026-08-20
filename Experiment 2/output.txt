@@ -1,0 +1,28 @@
+Enter filename: iplex.c
+Delimiter       #
+Preprocessor Directive  include
+Delimiter       <
+Identifier      stdioh
+Delimiter       >
+Keyword         int
+Identifier      main
+Delimiter       (
+Delimiter       )
+Delimiter       {
+Keyword         int
+Identifier      x
+Operator        =
+Delimiter       ;
+Identifier      10
+Identifier      printf
+Delimiter       (
+Delimiter       ,
+Identifier      x
+Delimiter       )
+Delimiter       ;
+Keyword         return
+Delimiter       ;
+Delimiter       }
+Identifier      0
+
+End of file

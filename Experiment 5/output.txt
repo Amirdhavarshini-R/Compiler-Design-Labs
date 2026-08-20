@@ -1,0 +1,7 @@
+Enter a C control structure syntax:
+if(a==b)
+Invalid control structure syntax.
+
+Enter a C control structure syntax:
+if(x<5){ y=10;}
+Valid control structure syntax.
