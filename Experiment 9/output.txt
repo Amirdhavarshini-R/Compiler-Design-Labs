@@ -1,0 +1,8 @@
+Enter Three Address Code statements (end with Ctrl+D):
+a=2+4;
+// Constant Folding: 2 + 4 -> 6
+a = 6
+b=d*1
+// Algebraic Simplification: x * 1 -> x
+b=d
+Syntax Error: syntax error
